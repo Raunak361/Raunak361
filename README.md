@@ -9,11 +9,11 @@
     <img src="assets/btn-resume.svg" height="38" alt="Resume" />
   </a>
   &nbsp;
-  <a href="https://linkedin.com/in/your-handle">
+  <a href="https://www.linkedin.com/in/raunak28/">
     <img src="assets/btn-linkedin.svg" height="38" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:raunaksh4@gmail.com">
     <img src="assets/btn-email.svg" height="38" alt="Email" />
   </a>
 </p>
