@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 124 38" width="124" height="38" role="img" aria-label="Email">
+  <rect x="0.5" y="0.5" width="123" height="37" rx="6" fill="#F4F1EB" stroke="#C7C5BF" />
+  <rect x="16" y="12.5" width="17" height="13" rx="2" fill="none" stroke="#A56B42" stroke-width="1.7" />
+  <path d="M17 14l7.5 5.5L32 14" fill="none" stroke="#A56B42" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="44" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#30343A" letter-spacing="0.4">Email</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175" role="img" aria-label="Assist Project Card">
+  <rect x="0.75" y="0.75" width="298.5" height="173.5" rx="12" fill="#F4F1EB" stroke="#C7C5BF" stroke-width="1.5" />
+  <rect x="18" y="18" width="28" height="4" rx="2" fill="#A56B42" />
+
+  <text x="18" y="46" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="17" font-weight="700" fill="#30343A">Assist</text>
+  <text x="282" y="45" text-anchor="end" font-family="&#39;SFMono-Regular&#39;, Consolas, monospace" font-size="10" fill="#687D83">REPO ↗</text>
+
+  <text x="18" y="72" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="12" fill="#30343A" opacity="0.82">RAG PDF question-answering system</text>
+  <text x="18" y="90" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Arial, sans-serif" font-size="12" fill="#30343A" opacity="0.82">with semantic search &amp; source citations.</text>
+
+  <line x1="18" y1="118" x2="282" y2="118" stroke="#C7C5BF" stroke-width="0.9" />
+
+  
+  <g transform="translate(18, 132)">
+    
+    <g transform="translate(0, 1)">
+      <title>Python</title>
+      <rect x="3" y="2" width="15" height="7" rx="3" fill="#3776AB" />
+      <rect x="3" y="11" width="15" height="7" rx="3" fill="#FFD43B" />
+      <circle cx="7" cy="5.5" r="1.2" fill="#FFFFFF" />
+      <circle cx="14" cy="14.5" r="1.2" fill="#30343A" />
+    </g>
+    
+    <g transform="translate(34, 1)">
+      <title>FastAPI</title>
+      <circle cx="10.5" cy="10.5" r="9.5" fill="#009688" />
+      <path d="M11.5 5L7 11.5h3.5L9.5 16l4.5-6.5h-3.5z" fill="#FFFFFF" />
+    </g>
+    
+    <g transform="translate(68, 0)">
+      <title>PostgreSQL / pgvector</title>
+      <ellipse cx="11" cy="6" rx="7" ry="2.8" fill="none" stroke="#4169E1" stroke-width="1.7" />
+      <path d="M4 6v10c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V6" fill="none" stroke="#4169E1" stroke-width="1.7" />
+      <path d="M4 11c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8" fill="none" stroke="#4169E1" stroke-width="1.7" />
+    </g>
+    
+    <g transform="translate(102, 1)">
+      <title>Google Gemini</title>
+      <path d="M10.5 1.5C11.5 7 14 9.5 19.5 10.5C14 11.5 11.5 14 10.5 19.5C9.5 14 7 11.5 1.5 10.5C7 9.5 9.5 7 10.5 1.5Z" fill="#8E75B2" />
+    </g>
+    
+    <g transform="translate(136, 1)">
+      <title>Docker</title>
+      <rect x="4" y="5" width="3.5" height="3.5" fill="#2496ED" />
+      <rect x="8.5" y="5" width="3.5" height="3.5" fill="#2496ED" />
+      <rect x="13" y="5" width="3.5" height="3.5" fill="#2496ED" />
+      <rect x="8.5" y="1" width="3.5" height="3.5" fill="#2496ED" />
+      <path d="M2 10.5h17c-.5 5-4 7.5-9.5 7.5C4.5 18 2 15 2 10.5z" fill="#2496ED" />
+    </g>
+  </g>
+</svg>

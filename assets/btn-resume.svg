@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 38" width="132" height="38" role="img" aria-label="Resume">
+  <rect x="0.5" y="0.5" width="131" height="37" rx="6" fill="#30343A" stroke="#30343A" />
+  <path d="M18 11h7l4 4v12a1 1 0 0 1-1 1H18a1 1 0 0 1-1-1V12a1 1 0 0 1 1-1z" fill="none" stroke="#F4F1EB" stroke-width="1.6" stroke-linejoin="round" />
+  <path d="M25 11v4h4" fill="none" stroke="#F4F1EB" stroke-width="1.6" stroke-linejoin="round" />
+  <line x1="20" y1="20" x2="26" y2="20" stroke="#A56B42" stroke-width="1.6" stroke-linecap="round" />
+  <line x1="20" y1="23.5" x2="24.5" y2="23.5" stroke="#A56B42" stroke-width="1.6" stroke-linecap="round" />
+  <text x="41" y="23.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600" fill="#F4F1EB" letter-spacing="0.4">Resume</text>
+</svg>
