@@ -1,173 +1,147 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d100f&height=8" width="100%" alt="">
-
-<table>
-<tr>
-<td>
-
-<sub>PROFILE / ENGINEERING NOTEBOOK &nbsp;·&nbsp; INDIA</sub>
-
-# Raunak<span style="color:#d96b5f">.</span>
-
-<em>Building useful systems, one deliberate layer at a time.</em>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=101311&height=100&section=header&text=RAUNAK&fontSize=38&fontColor=E9E5DC&fontAlignY=55&desc=ENGINEERING%20NOTEBOOK&descSize=11&descColor=D66B5D&descAlignY=82" width="100%" />
 
 <br>
 
-<sub>JAVA &nbsp;·&nbsp; BACKEND ENGINEERING &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; RAG SYSTEMS</sub>
+<img src="https://img.shields.io/badge/PROFILE-BACKEND%20ENGINEER-D66B5D?style=flat-square" />
+<img src="https://img.shields.io/badge/FOCUS-JAVA%20%26%20AI-83A99A?style=flat-square" />
+<img src="https://img.shields.io/badge/LOCATION-INDIA-D8C6A5?style=flat-square" />
 
-</td>
-<td align="right">
+# Raunak.
 
-<img src="https://github.com/Raunak361.png" width="112" alt="GitHub avatar">
+*Building useful systems, one deliberate layer at a time.*
 
-</td>
-</tr>
-</table>
+Java · Spring Boot · Python · RAG · Backend Engineering
 
-<table>
-<tr>
-<td align="left"><sub>PRIMARY LANGUAGE</sub><br><strong>Java</strong></td>
-<td align="left"><sub>BACKEND</sub><br><strong>Spring Boot</strong></td>
-<td align="left"><sub>AI ENGINEERING</sub><br><strong>RAG / FastAPI</strong></td>
-<td align="left"><sub>FOCUS</sub><br><strong>Systems</strong></td>
-</tr>
-</table>
+<br>
 
-<a href="https://github.com/Raunak361">GITHUB</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/Raunak361?tab=repositories">REPOSITORIES</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://github.com/Raunak361?tab=stars">STARRED WORK</a>
+<a href="https://github.com/Raunak361">
+<img src="https://github.com/Raunak361.png" width="110" alt="Raunak's profile"/>
+</a>
+
+<br>
+
+<a href="https://github.com/Raunak361?tab=repositories">
+<img src="https://img.shields.io/badge/REPOSITORIES-252522?style=for-the-badge&logo=github&logoColor=E9E5DC"/>
+</a>
+<a href="https://github.com/Raunak361?tab=stars">
+<img src="https://img.shields.io/badge/STARRED_WORK-252522?style=for-the-badge&logo=github&logoColor=D66B5D"/>
+</a>
 
 </div>
 
 ---
 
-## 01 / Selected work
+## 01 / Selected repositories
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-<sub>FOLIO I &nbsp;·&nbsp; JAVA / SPRING BOOT</sub>
+**FOLIO I · JAVA / BACKEND**
 
 ### CareerSync
 
-A job-opportunity monitoring platform that collects listings from company career pages and tracks changes over time.
+Job opportunity monitoring platform that collects and tracks listings from company career pages.
 
-**Stack**  
-`Java` `Spring Boot` `Spring Security` `PostgreSQL` `Jsoup`
+`Java` `Spring Boot` `PostgreSQL` `Jsoup` `Spring Security`
 
-<a href="https://github.com/Raunak361/CareerSync">↗ Repository</a>
-&nbsp;·&nbsp;
-<a href="https://career-sync-two-azure.vercel.app/login">↗ Live application</a>
+[Explore repository →](https://github.com/Raunak361/CareerSync)
 
 </td>
 <td width="50%" valign="top">
 
-<sub>FOLIO II &nbsp;·&nbsp; PYTHON / AI ENGINEERING</sub>
+**FOLIO II · PYTHON / AI**
 
 ### Assist
 
-A retrieval-augmented generation application that answers questions using information retrieved from supplied documents.
+A Retrieval-Augmented Generation application for document-based question answering using vector search.
 
-**Stack**  
-`Python` `FastAPI` `PostgreSQL` `pgvector` `Embeddings`
+`Python` `FastAPI` `PostgreSQL` `pgvector`
 
-<a href="https://github.com/Raunak361?tab=repositories">↗ Repository</a>
+[Explore my repositories →](https://github.com/Raunak361?tab=repositories)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub>FOLIO III &nbsp;·&nbsp; CORE JAVA / CONCURRENCY</sub>
+**FOLIO III · CORE JAVA**
 
 ### Rate Limiter
 
-An in-memory rate-limiting library with configurable algorithms, per-client state, concurrency handling, and cleanup.
+An in-memory rate limiter implementing Sliding Window and Token Bucket algorithms with concurrent access support.
 
-**Stack**  
 `Java` `Maven` `JUnit` `Concurrency`
 
-<a href="https://github.com/Raunak361?tab=repositories">↗ Repository</a>
+[Explore my repositories →](https://github.com/Raunak361?tab=repositories)
 
 </td>
 <td width="50%" valign="top">
 
-<sub>FOLIO IV &nbsp;·&nbsp; CURRENT EXPLORATION</sub>
+**FOLIO IV · ENGINEERING**
 
-### Engineering notes
+### Current explorations
 
-Exploring backend architecture, API design, data structures, concurrency, and practical AI integration.
+Working through backend architecture, data structures, system design and practical AI integration.
 
-**Areas**  
-`System Design` `DSA` `SQL` `RAG` `Cloud`
+`DSA` `SQL` `System Design` `RAG`
 
-<a href="https://github.com/Raunak361?tab=repositories">↗ Browse repositories</a>
-
-</td>
-</tr>
-</table>
-
-## 02 / Technical toolkit
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**LANGUAGES**
-
-![Java](https://img.shields.io/badge/Java-252321?style=flat-square&logo=openjdk&logoColor=e5a36b)
-![Python](https://img.shields.io/badge/Python-252321?style=flat-square&logo=python&logoColor=e5a36b)
-![SQL](https://img.shields.io/badge/SQL-252321?style=flat-square&logo=postgresql&logoColor=7db7a7)
-![JavaScript](https://img.shields.io/badge/JavaScript-252321?style=flat-square&logo=javascript&logoColor=e5c477)
-
-**BACKEND & DATA**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-252321?style=flat-square&logo=springboot&logoColor=7db7a7)
-![FastAPI](https://img.shields.io/badge/FastAPI-252321?style=flat-square&logo=fastapi&logoColor=7db7a7)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252321?style=flat-square&logo=postgresql&logoColor=7db7a7)
-![MySQL](https://img.shields.io/badge/MySQL-252321?style=flat-square&logo=mysql&logoColor=e5c477)
-
-</td>
-<td valign="top" width="50%">
-
-**TOOLS & WORKFLOW**
-
-![Git](https://img.shields.io/badge/Git-252321?style=flat-square&logo=git&logoColor=d96b5f)
-![GitHub](https://img.shields.io/badge/GitHub-252321?style=flat-square&logo=github&logoColor=f0eee8)
-![Docker](https://img.shields.io/badge/Docker-252321?style=flat-square&logo=docker&logoColor=7db7a7)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-252321?style=flat-square&logo=intellijidea&logoColor=f0eee8)
-![VS Code](https://img.shields.io/badge/VS_Code-252321?style=flat-square&logo=visualstudiocode&logoColor=7db7a7)
-
-**AI ENGINEERING**
-
-`Retrieval-Augmented Generation`  
-`Vector Search` `Embeddings` `Document Processing`
+[Browse repositories →](https://github.com/Raunak361?tab=repositories)
 
 </td>
 </tr>
 </table>
 
-## 03 / Contribution record
+---
+
+## 02 / Technical arsenal
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Raunak361/Raunak361/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph">
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,sql&theme=dark" />
+
+<br><br>
+
+**BACKEND & DATABASES**
+
+<img src="https://skillicons.dev/icons?i=spring,fastapi,postgres,mysql&theme=dark" />
+
+<br><br>
+
+**DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,idea,vscode,postman&theme=dark" />
 
 </div>
 
-<sub>Contribution animation is generated by the GitHub Actions workflow in this profile repository.</sub>
+---
+
+## 03 / Engineering activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raunak361&bg_color=101311&color=E9E5DC&line=D66B5D&point=83A99A&area=true&hide_border=true&custom_title=Contribution%20Timeline" />
+
+<br><br>
+
+<img width="100%" src="https://raw.githubusercontent.com/Raunak361/Raunak361/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution graph" />
+
+</div>
+
+---
 
 ## 04 / GitHub statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Raunak361&show_icons=true&hide_border=true&bg_color=0d100f&title_color=d96b5f&text_color=d9d5cc&icon_color=7db7a7&ring_color=e5c477" alt="GitHub statistics">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Raunak361&show_icons=true&hide_border=true&bg_color=101311&title_color=D66B5D&text_color=E9E5DC&icon_color=83A99A" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raunak361&layout=compact&hide_border=true&bg_color=0d100f&title_color=d96b5f&text_color=d9d5cc" alt="Most used languages">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raunak361&layout=compact&hide_border=true&bg_color=101311&title_color=D66B5D&text_color=E9E5DC" />
 
 </div>
 
@@ -175,10 +149,8 @@ Exploring backend architecture, API design, data structures, concurrency, and pr
 
 <div align="center">
 
-<sub>MAKE IT WORK. UNDERSTAND WHY. MAKE IT BETTER.</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=101311&height=65&section=footer&text=BUILD%20%2F%20LEARN%20%2F%20REPEAT&fontSize=15&fontColor=D8C6A5" width="100%" />
 
-<br>
-
-<sub>© RAUNAK &nbsp;·&nbsp; BUILT WITH CURIOSITY AND CARE</sub>
+<sub>RAUNAK · ENGINEERING NOTEBOOK · 2026</sub>
 
 </div>
