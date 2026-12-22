@@ -1,16 +1,184 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Raunak361/Raunak361** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d100f&height=8" width="100%" alt="">
 
-Here are some ideas to get you started:
+<table>
+<tr>
+<td>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>PROFILE / ENGINEERING NOTEBOOK &nbsp;·&nbsp; INDIA</sub>
+
+# Raunak<span style="color:#d96b5f">.</span>
+
+<em>Building useful systems, one deliberate layer at a time.</em>
+
+<br>
+
+<sub>JAVA &nbsp;·&nbsp; BACKEND ENGINEERING &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; RAG SYSTEMS</sub>
+
+</td>
+<td align="right">
+
+<img src="https://github.com/Raunak361.png" width="112" alt="GitHub avatar">
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="left"><sub>PRIMARY LANGUAGE</sub><br><strong>Java</strong></td>
+<td align="left"><sub>BACKEND</sub><br><strong>Spring Boot</strong></td>
+<td align="left"><sub>AI ENGINEERING</sub><br><strong>RAG / FastAPI</strong></td>
+<td align="left"><sub>FOCUS</sub><br><strong>Systems</strong></td>
+</tr>
+</table>
+
+<a href="https://github.com/Raunak361">GITHUB</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Raunak361?tab=repositories">REPOSITORIES</a>
+&nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://github.com/Raunak361?tab=stars">STARRED WORK</a>
+
+</div>
+
+---
+
+## 01 / Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>FOLIO I &nbsp;·&nbsp; JAVA / SPRING BOOT</sub>
+
+### CareerSync
+
+A job-opportunity monitoring platform that collects listings from company career pages and tracks changes over time.
+
+**Stack**  
+`Java` `Spring Boot` `Spring Security` `PostgreSQL` `Jsoup`
+
+<a href="https://github.com/Raunak361/CareerSync">↗ Repository</a>
+&nbsp;·&nbsp;
+<a href="https://career-sync-two-azure.vercel.app/login">↗ Live application</a>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>FOLIO II &nbsp;·&nbsp; PYTHON / AI ENGINEERING</sub>
+
+### Assist
+
+A retrieval-augmented generation application that answers questions using information retrieved from supplied documents.
+
+**Stack**  
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Embeddings`
+
+<a href="https://github.com/Raunak361?tab=repositories">↗ Repository</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>FOLIO III &nbsp;·&nbsp; CORE JAVA / CONCURRENCY</sub>
+
+### Rate Limiter
+
+An in-memory rate-limiting library with configurable algorithms, per-client state, concurrency handling, and cleanup.
+
+**Stack**  
+`Java` `Maven` `JUnit` `Concurrency`
+
+<a href="https://github.com/Raunak361?tab=repositories">↗ Repository</a>
+
+</td>
+<td width="50%" valign="top">
+
+<sub>FOLIO IV &nbsp;·&nbsp; CURRENT EXPLORATION</sub>
+
+### Engineering notes
+
+Exploring backend architecture, API design, data structures, concurrency, and practical AI integration.
+
+**Areas**  
+`System Design` `DSA` `SQL` `RAG` `Cloud`
+
+<a href="https://github.com/Raunak361?tab=repositories">↗ Browse repositories</a>
+
+</td>
+</tr>
+</table>
+
+## 02 / Technical toolkit
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+**LANGUAGES**
+
+![Java](https://img.shields.io/badge/Java-252321?style=flat-square&logo=openjdk&logoColor=e5a36b)
+![Python](https://img.shields.io/badge/Python-252321?style=flat-square&logo=python&logoColor=e5a36b)
+![SQL](https://img.shields.io/badge/SQL-252321?style=flat-square&logo=postgresql&logoColor=7db7a7)
+![JavaScript](https://img.shields.io/badge/JavaScript-252321?style=flat-square&logo=javascript&logoColor=e5c477)
+
+**BACKEND & DATA**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-252321?style=flat-square&logo=springboot&logoColor=7db7a7)
+![FastAPI](https://img.shields.io/badge/FastAPI-252321?style=flat-square&logo=fastapi&logoColor=7db7a7)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252321?style=flat-square&logo=postgresql&logoColor=7db7a7)
+![MySQL](https://img.shields.io/badge/MySQL-252321?style=flat-square&logo=mysql&logoColor=e5c477)
+
+</td>
+<td valign="top" width="50%">
+
+**TOOLS & WORKFLOW**
+
+![Git](https://img.shields.io/badge/Git-252321?style=flat-square&logo=git&logoColor=d96b5f)
+![GitHub](https://img.shields.io/badge/GitHub-252321?style=flat-square&logo=github&logoColor=f0eee8)
+![Docker](https://img.shields.io/badge/Docker-252321?style=flat-square&logo=docker&logoColor=7db7a7)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-252321?style=flat-square&logo=intellijidea&logoColor=f0eee8)
+![VS Code](https://img.shields.io/badge/VS_Code-252321?style=flat-square&logo=visualstudiocode&logoColor=7db7a7)
+
+**AI ENGINEERING**
+
+`Retrieval-Augmented Generation`  
+`Vector Search` `Embeddings` `Document Processing`
+
+</td>
+</tr>
+</table>
+
+## 03 / Contribution record
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Raunak361/Raunak361/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution graph">
+
+</div>
+
+<sub>Contribution animation is generated by the GitHub Actions workflow in this profile repository.</sub>
+
+## 04 / GitHub statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Raunak361&show_icons=true&hide_border=true&bg_color=0d100f&title_color=d96b5f&text_color=d9d5cc&icon_color=7db7a7&ring_color=e5c477" alt="GitHub statistics">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raunak361&layout=compact&hide_border=true&bg_color=0d100f&title_color=d96b5f&text_color=d9d5cc" alt="Most used languages">
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>MAKE IT WORK. UNDERSTAND WHY. MAKE IT BETTER.</sub>
+
+<br>
+
+<sub>© RAUNAK &nbsp;·&nbsp; BUILT WITH CURIOSITY AND CARE</sub>
+
+</div>
