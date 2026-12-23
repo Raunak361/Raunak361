@@ -25,7 +25,7 @@
 - **Focus:** Backend engineering with **Java (Spring Boot)** and **Python (FastAPI)**, building REST APIs and data-driven services.
 - **Currently Working On:** Concurrency-safe backend components, RAG pipelines with `pgvector` and Gemini API, and automated job-monitoring systems.
 - **Open to Collaborate:** Backend systems, API design, Java/Spring Boot projects, and open-source performance testing.
-- **Background:** B.Tech Computer Science student at **School of IT, RGPV Bhopal** (Class of 2028), based in India.
+- **Background:** B.Tech Computer Science student at **School of IT, RGPV Bhopal** (Class of 2028), based in India.**NAVODAYAN**
 
 ---
 
